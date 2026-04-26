@@ -3,4 +3,5 @@ __pycache__/
 *.pyc
 .idea/
 .vscode/
-*.db
+*.db.DS_Store
+zajecia1/
